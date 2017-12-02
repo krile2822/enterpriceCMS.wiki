@@ -1,10 +1,9 @@
-### Deployment checklist for starter CMS application
+## Deployment checklist for starter CMS application
 
 
-## Clone the repository: git clone https://gitlab.dev.icbtech.rs/Web-projects/mfCMS.git  (develop branch)
+### Clone the repository
 
-
-##  1. Run the following commands in terminal:
+###  1. Run the following commands in terminal:
 
 <pre>
 $ composer update ( updating composer.json requirements)
@@ -12,13 +11,13 @@ $ composer update ( updating composer.json requirements)
 $ npm install (update node packages)
 </pre>
 
-## 2. If public/storage folder exist, delete it, and recreate with command
+### 2. If public/storage folder exist, delete it, and recreate with command
 
 <pre>$ php artisan storage:link</pre>
 
 This command creates symbolic link between storage/app/public and public/storage.
 
-##  3. Set the languages in the config/app.php file.
+###  3. Set the languages in the config/app.php file.
 
 Default language variable:  'locale' => 'en' 
 
@@ -40,7 +39,7 @@ One language is mandatory!!!
 
 If the project is multilingual the URL contains the locale tag.
 
-## 4. Set the database credentials in the .env file
+### 4. Set the database credentials in the .env file
 
 <pre>
 DB_CONNECTION = mysql
@@ -51,7 +50,7 @@ DB_USERNAME = username_goes_here
 DB_PASSWORD = password_goes_here
 </pre>
 
-## 5. Configure the SMTP settings if you need it
+### 5. Configure the SMTP settings if you need it
 
 <pre>
 MAIL_DRIVER = smtp
@@ -62,19 +61,19 @@ MAIL_PASSWORD = password_goes_here
 MAIL_ENCRYPTION = encryption_goes_here
 </pre>
 
-## 6. Run the migrations to create tables in the database
+### 6. Run the migrations to create tables in the database
 
 <pre>
 $ php artisan migrate
 </pre>
 
-## 7. Run the seed files to fill the tables with datas
+### 7. Run the seed files to fill the tables with datas
 
 <pre>
 $ php artisan db:seed
 </pre>
 
-## 8. Run the server
+### 8. Run the server
 
 <pre>
 $ php artisan serve
