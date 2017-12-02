@@ -35,7 +35,7 @@ Default language variable:  'locale' => 'en'
 </pre>
 There is the “locales” array. You can add or remove languages. This array will decide is the project multilingual or not. If contains only one language, the project is not multilingual, if contains 2 ore more, the project is multilingual.
 
-One language is mandatory!!! 
+One language is mandatory!!! English is the default language.
 
 If the project is multilingual the URL contains the locale tag.
 
